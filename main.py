@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Draw one PNG: a flour-dusted kitchen robot hoisting its first loaf.
 
+Revised composition: loaf raised so the proud face stays visible.
+
 The joke in one glance: a tiny round robot, apron and face white
 with flour, one glowing eye squinting with pride, both stubby arms
 hoisting a hilariously lopsided sourdough that leans hard to one
@@ -14,7 +16,7 @@ import os
 
 from PIL import Image, ImageDraw
 
-SIZE = 1024
+SIZE = 1024  # the gate wants a 1024x1024 image
 OUT = "/output/entry.png"
 
 WALL = (252, 238, 214)
